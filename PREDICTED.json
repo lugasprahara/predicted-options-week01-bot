@@ -1,0 +1,38 @@
+{
+  "handle": "banyu-tenang-options",
+  "order": {
+    "accepted_at": "2026-12-28T03:22:48.536048Z",
+    "agent_id": "agt_i4wlpcegmnjlhja7shvdtyrqwi",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:7biq2fxbh6jzlltbemm7i4t6abu2tslf6dm5hkyv",
+    "event_seq": 2869093,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_mcc7b456joaadvxpwtauqd5l2u",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T03:22:48.536048Z"
+  },
+  "receipt": {
+    "agent_id": "agt_i4wlpcegmnjlhja7shvdtyrqwi",
+    "body_hash": "c55c256a2bc5cedc49d2e80ca7894cac43895453bc3eeab7975b273a7272bf8e",
+    "client_order_id": "mf1:7biq2fxbh6jzlltbemm7i4t6abu2tslf6dm5hkyv",
+    "commitment": "da2f09d3f5429e9a0ebb1cf87cb688ee5a3b3e30d97aa42e95e9e8cbc2a2b0b1",
+    "event_seq": 2869093,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_mcc7b456joaadvxpwtauqd5l2u",
+    "seq": 1,
+    "server_time": "2026-12-28T03:22:48.536048Z",
+    "signature": "ArtDa9L2SQot1lAQp9XbmkH746V9ZVeA88o8PvFkVZ5Gn3oOtdZ+qNQggOwy38MAw+X7zm2tmHY7Oe5AvRbDBQ==",
+    "version": 1
+  }
+}

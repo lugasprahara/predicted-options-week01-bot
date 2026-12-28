@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+state.json
+state.json.tmp
+bot.log.jsonl
+*.key
+.env
